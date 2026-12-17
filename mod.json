@@ -1,7 +1,0 @@
-MegaCheat/
-├── mod.json
-├── CMakeLists.txt
-└── src/
-    ├── main.cpp
-    ├── cheats.hpp
-    └── cheats.cpp
