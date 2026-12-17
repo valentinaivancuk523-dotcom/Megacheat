@@ -1,0 +1,28 @@
+{
+  "geode": "4.0.0",
+  "version": "v1.0.0",
+  "id": "valentina.megacheat",
+  "name": "MegaCheat",
+  "developer": "Valentina",
+  "description": "MegaCheat with Safe Mode",
+  "settings": {
+    "safe-mode": {
+      "name": "Safe Mode",
+      "description": "Disables all cheat features.",
+      "type": "bool",
+      "default": true
+    },
+    "practice-helper": {
+      "name": "Practice Helper",
+      "description": "Enables practice-mode helper features.",
+      "type": "bool",
+      "default": true
+    },
+    "show-status": {
+      "name": "Show Status",
+      "description": "Shows mod status in the log.",
+      "type": "bool",
+      "default": true
+    }
+  }
+}
